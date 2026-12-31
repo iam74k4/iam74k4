@@ -32,6 +32,17 @@
       "duration": "2:57",
       "url": "https://music.apple.com/us/album/the-nights/1440829274?i=1440829549",
       "art": "assets/music/1440829549.jpg"
+    },
+    {
+      "term": "Martin Garrix U2 Fireflies",
+      "track_id": 6788997128,
+      "title": "Fireflies",
+      "artist": "Martin Garrix & U2",
+      "kind": "Single",
+      "year": "2026",
+      "duration": "4:24",
+      "url": "https://music.apple.com/us/album/fireflies/6788997127?i=6788997128",
+      "art": "assets/music/6788997128.jpg"
     }
   ]
 }
